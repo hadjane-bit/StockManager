@@ -1,0 +1,39 @@
+{
+  "expo": {
+    "name": "Stock Manager",
+    "slug": "StockApp",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundColor": "#1565C0"
+      },
+      "package": "com.stockapp.manager"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Acces a vos photos pour illustrer les objets du stock.",
+          "cameraPermission": "Acces a la camera pour photographier les objets."
+        }
+      ],
+      "expo-sqlite"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "783a5cdc-a0d8-41dd-b38c-0ebf87bebea6"
+      }
+    },
+    "owner": "hadjane"
+  }
+}
